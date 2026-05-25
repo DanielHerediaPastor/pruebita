@@ -1,0 +1,36 @@
+.ContainerPeopleDetail {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.InfoPeopleDetail {
+    width: 700px;
+    padding: 30px;
+    border-radius: 15px;
+    background-color: rgba(0,0,0,0.7);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.InfoPeopleDetail h1 {
+    color: #FABADA;
+}
+
+.BackButton {
+    width: 150px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #FABADA;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 1s;
+}
+
+.BackButton:hover {
+    transform: scale(1.05);
+}
